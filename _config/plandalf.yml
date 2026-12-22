@@ -1,0 +1,11 @@
+---
+Name: plandalf
+---
+SilverStripe\SiteConfig\SiteConfig:
+  extensions:
+    - Plandalf\Silverstripe\Settings
+SilverStripe\Core\Injector\Injector:
+  SilverStripe\Control\Director:
+    properties:
+      Middlewares:
+        Plandalf: '%$Plandalf\Silverstripe\Loader'

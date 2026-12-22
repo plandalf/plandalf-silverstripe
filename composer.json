@@ -1,0 +1,16 @@
+{
+    "name": "plandalf/silverstripe-plandalf",
+    "type": "silverstripe-vendormodule",
+    "description": "Plandalf Buy buttons, Checkouts and Deadline timers for Silverstripe CMS",
+    "license": "MIT",
+    "keywords": ["silverstripe", "checkout", "elemental"],
+    "require": {
+        "php": "^8.1",
+        "silverstripe/cms": "^5.4 || ^6.0",
+        "silverstripe/siteconfig": "^5.4 || ^6.0",
+        "silverstripe/vendor-plugin": "^2 || ^3"
+    },
+    "suggest": {"dnadesign/silverstripe-elemental": "Place elements as content blocks"},
+    "autoload": {"psr-4": {"Plandalf\\Silverstripe\\": "src/"}},
+    "scripts": {"test": "php tests/run.php"}
+}
